@@ -1,0 +1,1 @@
+# StockPulse---Stock-Detection-and-Recommendation-Analyzer
